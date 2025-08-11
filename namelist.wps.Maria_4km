@@ -1,0 +1,39 @@
+&share
+ wrf_core = 'ARW',
+ max_dom = 1,
+ start_date = '2017-09-18_12:00:00','2005-12-01_00:00:00',
+ end_date   = '2017-09-23_12:00:00','2007-01-02_00:00:00',
+ interval_seconds = 10800
+ io_form_geogrid = 2,
+/
+
+&geogrid
+ parent_id         =   1,   1,
+ parent_grid_ratio =   1,   3,
+ i_parent_start    =   1,  137,
+ j_parent_start    =   1,  352,
+ e_we              =  878, 193,
+ e_sn              =  743,  451,
+ geog_data_res     = '5m','2m',
+ dx = 4000,
+ dy = 4000,
+ map_proj = 'mercator',
+ ref_lat   =  20,
+ ref_lon   = -65.0,
+ truelat1  =  20,
+ truelat2  =  0.0,
+ stand_lon = -65.0, 
+ geog_data_path = '/work2/01176/cmd58/stampede2/WRF/GEOG/WPS_GEOG'
+/
+
+&ungrib
+ out_format = 'WPS',
+ prefix = 'ERA5_Maria_27km',
+/
+
+&metgrid
+ fg_name = 'ERA5_Maria_27km'
+ constants_name = 'INVARIANT_ERA5:1979-01-01_00'
+ io_form_metgrid = 2,
+/
+
