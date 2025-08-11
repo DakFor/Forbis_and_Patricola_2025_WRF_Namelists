@@ -6,12 +6,21 @@ initial and lateral boundary conditions. The following Atlantic tropical cyclone
 simulated and are indicated within the namelists’ file names:
 
 -Hurricane Bob (1991)
+
 -Hurricane Florence (2018)
+
 -Hurricane Harvey (2017)
+
 -Hurricane Ian (2022)
+
 -Hurricane Ivan (2004)
+
 -Hurricane Katrina (2005)
+
 -Hurricane Maria (2017)
+
 -Hurricane Matthew (2016)
+
 -Hurricane Rita (2005)
+
 -Hurricane Sandy (2012)
